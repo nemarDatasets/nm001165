@@ -1,0 +1,79 @@
+{
+  "version": "2.0",
+  "pipeline_stage": "validated",
+  "authors": {
+    "Yi Shin Lin": {
+      "orcid": "0000-0002-2454-6601",
+      "affiliations": [
+        {
+          "name": "University of Leeds"
+        }
+      ]
+    },
+    "Jac Billington": {},
+    "Aravinda Ramakrishnan Srinivasan": {},
+    "Matteo  Leonetti": {},
+    "Gustav Markkula": {}
+  },
+  "related_identifiers": [
+    {
+      "identifier": "10.5281/zenodo.8346121",
+      "identifier_type": "DOI",
+      "relation_type": "IsDerivedFrom"
+    },
+    {
+      "identifier": "10.5281/zenodo.8321135",
+      "identifier_type": "DOI",
+      "relation_type": "IsDerivedFrom"
+    },
+    {
+      "identifier": "https://github.com/nemarDatasets/nm001165",
+      "identifier_type": "URL",
+      "relation_type": "IsDescribedBy"
+    },
+    {
+      "identifier": "https://nemar.org/dataset/nm001165",
+      "identifier_type": "URL",
+      "relation_type": "IsDescribedBy"
+    }
+  ],
+  "title": "EEG Dataset and Processing script Associated with the Manuscript, \"Using the Time-varying Drift Rate, the Signal Suppression and the Utility Maximisation to Account for Road Crossing Decisions\".",
+  "license": "CC-BY-4.0",
+  "dataset_type": "raw",
+  "resource_type_general": "Dataset",
+  "modalities": [
+    "eeg"
+  ],
+  "resource_type_specific": "EEG Dataset",
+  "sizes": [
+    "2.81 GB (25 files)"
+  ],
+  "formats": [
+    ".bdf",
+    ".json",
+    ".tsv",
+    ".yml"
+  ],
+  "description": "EEG recordings from 24 participants performing a road-crossing decision task, accompanying a manuscript on modelling crossing decisions with a time-varying drift rate, signal suppression and utility maximisation. The dataset provides down-sampled BDF EEG recordings in BIDS format. The upstream Zenodo record also archived behavioural data and MATLAB EEG processing scripts.",
+  "methods_description": "EEG was recorded with a Biosemi system and stored as down-sampled BDF files at 256 Hz. The BIDS conversion is signal-identical to the upstream Zenodo release.",
+  "keywords": [
+    {
+      "term": "EEG"
+    },
+    {
+      "term": "road crossing"
+    },
+    {
+      "term": "Decision Making",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D003657"
+    },
+    {
+      "term": "drift diffusion model"
+    },
+    {
+      "term": "pedestrian behaviour"
+    }
+  ],
+  "source_hash": "3de450d5c6cb40b9c36fe87d1dc5202f7b9449dad23e802a468d7e85f90d0dad"
+}
