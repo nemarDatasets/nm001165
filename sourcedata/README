@@ -1,0 +1,4 @@
+# Upstream source manifest (`10.5281/zenodo.8346121`)
+
+Source deposit: https://zenodo.org/records/8346121 (companion publication: https://doi.org/10.31234/osf.io/h5qwa).
+All physiological recordings in the upstream archive were converted to BIDS; non-recording spreadsheets/scripts remain at the upstream URL.

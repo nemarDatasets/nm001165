@@ -1,3 +1,6 @@
+1.0.3 2026-12-06
+  - Add verbatim EthicsApprovals and companion publication metadata (10.31234/osf.io/h5qwa), enrich EEG hardware/filter sidecars, generate 4-file derivatives/neuralreport QC summary, and update README.
+
 1.0.2 2026-12-06
   - events.tsv: 18640 event rows added from the recordings' own markers/annotations (existing rows unchanged) (enrich_events).
   - events.json: column descriptions added (enrich_events).
@@ -12,4 +15,4 @@
   - Version in dataset_description.json set to 1.0.1 (was 1.0.0).
 
 1.0.0 2026-12-05
-  - NEMAR BIDS conversion of EEG Dataset and Processing script Associated with the Manuscript, "Using the Time-varying Drift Rate, the Signal Suppression and the Utility Maximisation to Account for Road Crossing Decisions". (DOI 10.5281/zenodo.8346121): recordings converted without altering the signals.
+  - NEMAR BIDS conversion of EEG Dataset and Processing script Associated with the Manuscript, "Using the Time-varying Drift Rate, the Signal Suppression and the Utility Maximisation to Account for Road Crossing Decisions". (DOI 10.5281/zenodo.8346121): recordings converted with signal samples preserved unchanged.

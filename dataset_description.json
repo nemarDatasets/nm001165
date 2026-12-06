@@ -1,13 +1,13 @@
 {
   "Name": "EEG Dataset and Processing script Associated with the Manuscript, \"Using the Time-varying Drift Rate, the Signal Suppression and the Utility Maximisation to Account for Road Crossing Decisions\".",
   "BIDSVersion": "1.10.0",
-  "DatasetType": "raw",
+  "DatasetType": "derivative",
   "License": "CC-BY-4.0",
   "Authors": [
-    "Yi Shin Lin",
+    "Yi-Shin Lin",
     "Jac Billington",
     "Aravinda Ramakrishnan Srinivasan",
-    "Matteo  Leonetti",
+    "Matteo Leonetti",
     "Gustav Markkula"
   ],
   "SourceDatasets": [
@@ -17,9 +17,19 @@
     }
   ],
   "ReferencesAndLinks": [
-    "https://doi.org/10.5281/zenodo.8321135",
+    "https://doi.org/10.31234/osf.io/h5qwa",
     "https://zenodo.org/records/8346121"
   ],
-  "Version": "1.0.2",
-  "HowToAcknowledge": "Please cite the original data release and associated publication listed in SourceDatasets and ReferencesAndLinks."
+  "Version": "1.0.3",
+  "HowToAcknowledge": "Please cite the original data release and associated publication listed in SourceDatasets and ReferencesAndLinks.",
+  "GeneratedBy": [
+    {
+      "Name": "BioSemi ActiTools decimation (upstream)",
+      "Version": "9.01",
+      "Description": "Decimated 1024 Hz BioSemi ActiveTwo recordings to 256 Hz BDF files immediately after acquisition."
+    }
+  ],
+  "EthicsApprovals": [
+    "The study received ethical approval from the School of Psychology Research Ethics Committee at the University of Leeds on 24 January 2021 under the reference number PSYC-199."
+  ]
 }
