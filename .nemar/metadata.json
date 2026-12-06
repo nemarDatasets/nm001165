@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "enriched",
   "title": "EEG Dataset and Processing script Associated with the Manuscript, \"Using the Time-varying Drift Rate, the Signal Suppression and the Utility Maximisation to Account for Road Crossing Decisions\".",
-  "description": "This dataset contains downsampled BioSemi BDF EEG recordings from 24 adults performing a laboratory pedestrian road-crossing decision task (Experiment 2) at the University of Leeds. It is a BIDS derivative of an upstream Zenodo release and accompanies a manuscript modelling road-crossing decisions with time-varying drift rate, signal suppression and utility maximisation. Recordings contain 72 signal channels plus a trigger channel, sampled at 256 Hz.",
-  "methods_description": "EEG was acquired at 1,024 Hz with a BioSemi ActiveTwo system (64 scalp electrodes, 4 EOG electrodes, mastoid/auxiliary EXG channels) and decimated to 256 Hz using BioSemi ActiTools v9.01 immediately after acquisition. BDF sample values are unchanged from the upstream release, and header fields were anonymized.",
+  "description": "Continuous 73-channel BioSemi ActiveTwo EEG recordings from 24 adult participants performing a virtual first-person pedestrian road-crossing task in Unity. The task crossed two vehicle approach directions with four times-to-arrival. The dataset supports modelling of road-crossing decisions with time-varying drift rates, signal suppression and utility maximisation. Recordings were decimated from 1024 Hz to 256 Hz and are organized as a BIDS derivative.",
+  "methods_description": "EEG was recorded with a BioSemi ActiveTwo system at 1024 Hz and decimated to 256 Hz in ActiTools v9.01 with a 52 Hz anti-aliasing low-pass filter. Each file has 64 scalp EEG channels, 4 EOG channels, 4 MISC channels (mastoids and auxiliary inputs) and a digital trigger channel. The task comprised one practice block and four testing blocks of 32 trials, with two vehicle approach directions and four times-to-arrival (2.5, 3.0, 3.5 and 4.0 s).",
   "license": "CC-BY-4.0",
   "dataset_type": "derivative",
   "authors": {
@@ -41,22 +41,13 @@
       "value_uri": "http://id.nlm.nih.gov/mesh/D003657"
     },
     {
-      "term": "pedestrian behavior"
-    },
-    {
       "term": "drift diffusion model"
     },
     {
-      "term": "BioSemi"
+      "term": "virtual reality"
     },
     {
-      "term": "evidence accumulation"
-    },
-    {
-      "term": "signal suppression"
-    },
-    {
-      "term": "utility maximisation"
+      "term": "pedestrian behavior"
     }
   ],
   "related_identifiers": [
@@ -78,7 +69,12 @@
     {
       "identifier": "10.31234/osf.io/h5qwa",
       "identifier_type": "DOI",
-      "relation_type": "IsDescribedBy"
+      "relation_type": "References"
+    },
+    {
+      "identifier": "10.5281/zenodo.8321135",
+      "identifier_type": "DOI",
+      "relation_type": "IsDerivedFrom"
     }
   ],
   "resource_type_general": "Dataset",
@@ -97,5 +93,5 @@
     ".tsv",
     ".yml"
   ],
-  "source_hash": "5db26b9ff4aa7b9e298535be68588cc9f0037bb3c00a430e9a5ef261b2c9bf49"
+  "source_hash": "bd915554a4a311b7a4e5846cddb6e321a00cc9d6e0af23677b1cf5a1c9b1243f"
 }
