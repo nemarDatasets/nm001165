@@ -4,7 +4,7 @@
   "DatasetType": "derivative",
   "License": "CC-BY-4.0",
   "Authors": [
-    "Yi-Shin Lin",
+    "Yi Shin Lin",
     "Jac Billington",
     "Aravinda Ramakrishnan Srinivasan",
     "Matteo Leonetti",
@@ -13,14 +13,14 @@
   "SourceDatasets": [
     {
       "DOI": "10.5281/zenodo.8346121",
-      "URL": "https://zenodo.org/records/8346121"
+      "URL": "https://doi.org/10.5281/zenodo.8346121"
     }
   ],
   "ReferencesAndLinks": [
     "https://doi.org/10.31234/osf.io/h5qwa",
-    "https://zenodo.org/records/8346121"
+    "https://doi.org/10.5281/zenodo.8346121"
   ],
-  "Version": "1.0.3",
+  "Version": "1.0.4",
   "HowToAcknowledge": "Please cite the original data release and associated publication listed in SourceDatasets and ReferencesAndLinks.",
   "GeneratedBy": [
     {

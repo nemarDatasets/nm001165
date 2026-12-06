@@ -2,26 +2,27 @@
 
 ## Dataset overview
 
-Downsampled BioSemi BDF EEG recordings (`DatasetType: derivative`, `256.0 Hz`, `72` signal channels + `Status` trigger channel) from 24 adults (`task-deci`) performing a laboratory pedestrian road-crossing decision-making task (Experiment 2) at the University of Leeds:
+Continuous BioSemi ActiveTwo EEG recordings (`DatasetType: "derivative"` because upstream files were decimated immediately after `1024 Hz` acquisition to `256.0 Hz` in BioSemi ActiTools v9.01 with a `52 Hz` anti-aliasing low-pass filter) from 24 adult participants (`sub-01`..`sub-24`, `task-roadcrossing`) performing a virtual pedestrian road-crossing task at the University of Leeds:
 
-- Upstream Zenodo release: Yi-Shin Lin, Jac Billington, Aravinda Ramakrishnan Srinivasan, Matteo Leonetti, and Gustav Markkula, https://zenodo.org/records/8346121 (`10.5281/zenodo.8346121`, CC-BY-4.0)
-- Companion manuscript: Lin et al. (2023), *PsyArXiv*, https://doi.org/10.31234/osf.io/h5qwa
+- Upstream Zenodo release: https://doi.org/10.5281/zenodo.8346121 (`CC-BY-4.0`, concept DOI `10.5281/zenodo.8321135`)
+- Companion manuscript: Yi-Shin Lin, Jac Billington, Aravinda Ramakrishnan Srinivasan, Matteo Leonetti, and Gustav Markkula (2023), *PsyArXiv*, https://doi.org/10.31234/osf.io/h5qwa (Experiment 2)
 
-## Acquisition, upstream decimation, and BIDS conversion
+Total duration across all 24 `.bdf` recordings is `14.93 hours` (`14.926389 h`) measured directly from the BDF headers.
 
-EEG was acquired at `1,024 Hz` (`50 Hz` mains) with a `BioSemi ActiveTwo` system (64 scalp electrodes, 4 EOG electrodes, and mastoid/auxiliary EXG channels, `CMS/DRL` common-mode loop) and decimated immediately after acquisition to `256.0 Hz` (`52.0 Hz` anti-aliasing cutoff) in `.bdf` format using `BioSemi ActiTools (v9.01)` prior to offline EEGLAB filtering/ICA. BDF sample values are unchanged from Zenodo `8346121`; BDF header patient/recording fields were anonymized and start dates set to `01.01.85`. Companion behavioral archives and MATLAB scripts remain at https://zenodo.org/records/8346121.
+## Task label key and channel montage
 
-Total measured duration across all recordings is `14.93 hours`.
+- `task-roadcrossing`: Virtual first-person pedestrian road-crossing task implemented in Unity (Lin et al., 2023, Exp. 2; `1` practice block + `4` testing blocks of `32` trials across `2` vehicle approach directions `[left, right]` x `4` times-to-arrival `[2.5, 3.0, 3.5, 4.0 s]`). Upstream filenames carried the ActiTools decimation suffix `s<ID>-Deci.bdf`, mapped here to `sub-<01..24>_task-roadcrossing_eeg.bdf`.
+- Each BDF file contains `73` channels: `64` scalp `EEG` electrodes (`Fp1`..`O2`), `4` `EOG` electrodes (`EXG1`/`EXG2` horizontal EOG, `EXG3`/`EXG4` vertical EOG), `4` `MISC` channels (`EXG5`/`EXG6` left/right mastoids, `EXG7`/`EXG8` unconnected auxiliary inputs), and `1` digital `TRIG` channel (`Status`, `18,640` state transitions extracted into `*_events.tsv`).
 
-## Participant count
+## Participant count and omitted files (`sourcedata/README`)
 
-All `24` participants described in the upstream release and companion article are present one-to-one in `participants.tsv`.
+Participant count: Lin et al. (2023, PsyArXiv 10.31234/osf.io/h5qwa, Experiment 2, p. 36) recorded laboratory EEG from 24 participants (13 females, ages 19-62 years), matching all 24 BioSemi BDF files (sub-01..sub-24) in Zenodo 8346121. Companion script archive `eeg_data.zip` (`157 KB`) is omitted from this BIDS tree.
 
 ## Quality-control derivatives
 
-- `derivatives/neuralreport/` contains the 4-file automated BIDS quality-control report (`summary.json`, `report.html` with inline SVG diagnostics, `dataset_description.json`, and `README.md`) generated during NEMAR curation; it is not upstream data.
+- `derivatives/neuralreport/` contains the 4-file automated BIDS quality-control report (`summary.json`, `report.html`, `dataset_description.json`, and `README.md`) generated during NEMAR curation; it is not upstream data.
 
 ## Licence and ethics approvals
 
-- Licence: `CC-BY-4.0` (matching the upstream release).
-- Ethics approval (from https://doi.org/10.31234/osf.io/h5qwa, recorded verbatim in `dataset_description.json` `EthicsApprovals`): "The study received ethical approval from the School of Psychology Research Ethics Committee at the University of Leeds on 24 January 2021 under the reference number PSYC-199."
+- Licence: `CC-BY-4.0` (matching Zenodo `10.5281/zenodo.8346121`).
+- Ethics approval (from Lin et al., 2023, https://doi.org/10.31234/osf.io/h5qwa, p. 15, recorded verbatim in `dataset_description.json` `EthicsApprovals`): "The study received ethical approval from the School of Psychology Research Ethics Committee at the University of Leeds on 24 January 2021 under the reference number PSYC-199."

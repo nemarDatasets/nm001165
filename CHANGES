@@ -1,3 +1,6 @@
+1.0.4 2026-12-06
+  - Relabel upstream decimation token task-deci to protocol label task-roadcrossing across all 24 subjects, retype EXG1..4 to EOG and EXG5..8 to MISC (EEG=64, EOG=4, Misc=4, Trig=1), move task-deci_events.json to root events.json, and refresh NeuralReport QC.
+
 1.0.3 2026-12-06
   - Add verbatim EthicsApprovals and companion publication metadata (10.31234/osf.io/h5qwa), enrich EEG hardware/filter sidecars, generate 4-file derivatives/neuralreport QC summary, and update README.
 

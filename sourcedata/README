@@ -1,4 +1,6 @@
 # Upstream source manifest (`10.5281/zenodo.8346121`)
 
-Source deposit: https://zenodo.org/records/8346121 (companion publication: https://doi.org/10.31234/osf.io/h5qwa).
-All physiological recordings in the upstream archive were converted to BIDS; non-recording spreadsheets/scripts remain at the upstream URL.
+Source deposit: Yi Shin Lin, Jac Billington, Aravinda Ramakrishnan Srinivasan, Matteo Leonetti, and Gustav Markkula, "EEG Dataset and Processing script Associated with the Manuscript, \"Using the Time-varying Drift Rate, the Signal Suppression and the Utility Maximisation to Account for Road Crossing Decisions\".", Zenodo, https://doi.org/10.5281/zenodo.8346121 (`CC-BY-4.0`, concept DOI `10.5281/zenodo.8321135`).
+
+- Included byte-identically: all 24 BioSemi ActiveTwo `.bdf` files (`s1-Deci.bdf`..`s24-Deci.bdf`, decimated upstream from `1024 Hz` to `256 Hz` in BioSemi ActiTools v9.01) mapped to `sub-01`..`sub-24` under `task-roadcrossing`.
+- Omitted: `eeg_data.zip` (`157,210 B`, companion R/processing scripts and behavioral summary archive).

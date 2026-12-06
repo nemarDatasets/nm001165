@@ -1,0 +1,24 @@
+{
+  "TaskName": "roadcrossing",
+  "Manufacturer": "BioSemi",
+  "PowerLineFrequency": 50,
+  "SamplingFrequency": 256.0,
+  "SoftwareFilters": {
+    "ActiTools decimation anti-aliasing filter (upstream)": {
+      "LowPassCutoffHz": 52.0
+    }
+  },
+  "RecordingDuration": 2498.99609375,
+  "RecordingType": "continuous",
+  "EEGReference": "CMS/DRL",
+  "EEGGround": "n/a",
+  "EEGPlacementScheme": "10-20",
+  "EEGChannelCount": 64,
+  "EOGChannelCount": 4,
+  "ECGChannelCount": 0,
+  "EMGChannelCount": 0,
+  "MiscChannelCount": 4,
+  "TriggerChannelCount": 1,
+  "ManufacturersModelName": "ActiveTwo",
+  "TaskDescription": "Virtual pedestrian road-crossing decision paradigm across four vehicle time-to-arrival (TTA: 2.5, 3.0, 3.5, 4.0 s) and left/right approach conditions (Lin et al., 2023, Experiment 2)."
+}
