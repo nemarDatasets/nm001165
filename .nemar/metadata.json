@@ -1,11 +1,11 @@
 {
   "version": "2.0",
-  "pipeline_stage": "validated",
+  "pipeline_stage": "enriched",
   "title": "EEG Dataset and Processing script Associated with the Manuscript, \"Using the Time-varying Drift Rate, the Signal Suppression and the Utility Maximisation to Account for Road Crossing Decisions\".",
-  "description": "EEG recordings from 24 participants performing a road crossing decision task, accompanying a manuscript on modelling crossing decisions with a time-varying drift rate, signal suppression and utility maximisation. The dataset provides down-sampled BioSemi BDF recordings (256 Hz, about 14.9 hours in total) in BIDS format. The original Zenodo deposit also archived behavioural data and MATLAB scripts for EEG processing.",
-  "methods_description": "EEG was recorded with a BioSemi system and stored as down-sampled BDF files at 256 Hz. The BIDS conversion keeps the signal values unchanged and anonymises only the header fields.",
+  "description": "This dataset contains downsampled BioSemi BDF EEG recordings from 24 adults performing a laboratory pedestrian road-crossing decision task (Experiment 2) at the University of Leeds. It is a BIDS derivative of an upstream Zenodo release and accompanies a manuscript modelling road-crossing decisions with time-varying drift rate, signal suppression and utility maximisation. Recordings contain 72 signal channels plus a trigger channel, sampled at 256 Hz.",
+  "methods_description": "EEG was acquired at 1,024 Hz with a BioSemi ActiveTwo system (64 scalp electrodes, 4 EOG electrodes, mastoid/auxiliary EXG channels) and decimated to 256 Hz using BioSemi ActiTools v9.01 immediately after acquisition. BDF sample values are unchanged from the upstream release, and header fields were anonymized.",
   "license": "CC-BY-4.0",
-  "dataset_type": "raw",
+  "dataset_type": "derivative",
   "authors": {
     "Yi Shin Lin": {
       "orcid": "0000-0002-2454-6601",
@@ -16,9 +16,17 @@
       ]
     },
     "Jac Billington": {},
-    "Aravinda Ramakrishnan Srinivasan": {},
+    "Aravinda Ramakrishnan Srinivasan": {
+      "orcid": "0000-0001-9280-7837"
+    },
     "Matteo  Leonetti": {},
-    "Gustav Markkula": {}
+    "Gustav Markkula": {
+      "orcid": "0000-0003-0244-1582"
+    },
+    "Yi-Shin Lin": {
+      "orcid": "0000-0002-2454-6601"
+    },
+    "Matteo Leonetti": {}
   },
   "keywords": [
     {
@@ -33,20 +41,27 @@
       "value_uri": "http://id.nlm.nih.gov/mesh/D003657"
     },
     {
+      "term": "pedestrian behavior"
+    },
+    {
       "term": "drift diffusion model"
     },
     {
-      "term": "pedestrian behaviour"
+      "term": "BioSemi"
+    },
+    {
+      "term": "evidence accumulation"
+    },
+    {
+      "term": "signal suppression"
+    },
+    {
+      "term": "utility maximisation"
     }
   ],
   "related_identifiers": [
     {
       "identifier": "10.5281/zenodo.8346121",
-      "identifier_type": "DOI",
-      "relation_type": "IsDerivedFrom"
-    },
-    {
-      "identifier": "10.5281/zenodo.8321135",
       "identifier_type": "DOI",
       "relation_type": "IsDerivedFrom"
     },
@@ -58,6 +73,11 @@
     {
       "identifier": "https://nemar.org/dataset/nm001165",
       "identifier_type": "URL",
+      "relation_type": "IsDescribedBy"
+    },
+    {
+      "identifier": "10.31234/osf.io/h5qwa",
+      "identifier_type": "DOI",
       "relation_type": "IsDescribedBy"
     }
   ],
@@ -71,9 +91,11 @@
   ],
   "formats": [
     ".bdf",
+    ".html",
     ".json",
+    ".md",
     ".tsv",
     ".yml"
   ],
-  "source_hash": "571ebe3e9b99353219ae79f1593abb8b24ac82fdf88335b2e1a20707d7118160"
+  "source_hash": "5db26b9ff4aa7b9e298535be68588cc9f0037bb3c00a430e9a5ef261b2c9bf49"
 }
