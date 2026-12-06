@@ -1,6 +1,11 @@
 {
   "version": "2.0",
   "pipeline_stage": "validated",
+  "title": "EEG Dataset and Processing script Associated with the Manuscript, \"Using the Time-varying Drift Rate, the Signal Suppression and the Utility Maximisation to Account for Road Crossing Decisions\".",
+  "description": "EEG recordings from 24 participants performing a road crossing decision task, accompanying a manuscript on modelling crossing decisions with a time-varying drift rate, signal suppression and utility maximisation. The dataset provides down-sampled BioSemi BDF recordings (256 Hz, about 14.9 hours in total) in BIDS format. The original Zenodo deposit also archived behavioural data and MATLAB scripts for EEG processing.",
+  "methods_description": "EEG was recorded with a BioSemi system and stored as down-sampled BDF files at 256 Hz. The BIDS conversion keeps the signal values unchanged and anonymises only the header fields.",
+  "license": "CC-BY-4.0",
+  "dataset_type": "raw",
   "authors": {
     "Yi Shin Lin": {
       "orcid": "0000-0002-2454-6601",
@@ -15,6 +20,25 @@
     "Matteo  Leonetti": {},
     "Gustav Markkula": {}
   },
+  "keywords": [
+    {
+      "term": "EEG"
+    },
+    {
+      "term": "road crossing"
+    },
+    {
+      "term": "Decision Making",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D003657"
+    },
+    {
+      "term": "drift diffusion model"
+    },
+    {
+      "term": "pedestrian behaviour"
+    }
+  ],
   "related_identifiers": [
     {
       "identifier": "10.5281/zenodo.8346121",
@@ -37,16 +61,13 @@
       "relation_type": "IsDescribedBy"
     }
   ],
-  "title": "EEG Dataset and Processing script Associated with the Manuscript, \"Using the Time-varying Drift Rate, the Signal Suppression and the Utility Maximisation to Account for Road Crossing Decisions\".",
-  "license": "CC-BY-4.0",
-  "dataset_type": "raw",
   "resource_type_general": "Dataset",
+  "resource_type_specific": "EEG Dataset",
   "modalities": [
     "eeg"
   ],
-  "resource_type_specific": "EEG Dataset",
   "sizes": [
-    "2.81 GB (25 files)"
+    "2.81 GB (26 files)"
   ],
   "formats": [
     ".bdf",
@@ -54,26 +75,5 @@
     ".tsv",
     ".yml"
   ],
-  "description": "EEG recordings from 24 participants performing a road-crossing decision task, accompanying a manuscript on modelling crossing decisions with a time-varying drift rate, signal suppression and utility maximisation. The dataset provides down-sampled BDF EEG recordings in BIDS format. The upstream Zenodo record also archived behavioural data and MATLAB EEG processing scripts.",
-  "methods_description": "EEG was recorded with a Biosemi system and stored as down-sampled BDF files at 256 Hz. The BIDS conversion is signal-identical to the upstream Zenodo release.",
-  "keywords": [
-    {
-      "term": "EEG"
-    },
-    {
-      "term": "road crossing"
-    },
-    {
-      "term": "Decision Making",
-      "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D003657"
-    },
-    {
-      "term": "drift diffusion model"
-    },
-    {
-      "term": "pedestrian behaviour"
-    }
-  ],
-  "source_hash": "3de450d5c6cb40b9c36fe87d1dc5202f7b9449dad23e802a468d7e85f90d0dad"
+  "source_hash": "571ebe3e9b99353219ae79f1593abb8b24ac82fdf88335b2e1a20707d7118160"
 }
