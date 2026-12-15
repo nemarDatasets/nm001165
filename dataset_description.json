@@ -13,7 +13,8 @@
   "SourceDatasets": [
     {
       "DOI": "10.5281/zenodo.8346121",
-      "URL": "https://doi.org/10.5281/zenodo.8346121"
+      "URL": "https://doi.org/10.5281/zenodo.8346121",
+      "Version": "1"
     }
   ],
   "ReferencesAndLinks": [
