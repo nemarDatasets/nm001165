@@ -1,9 +1,9 @@
 {
   "version": "2.0",
-  "pipeline_stage": "validated",
+  "pipeline_stage": "enriched",
   "title": "EEG Dataset and Processing script Associated with the Manuscript, \"Using the Time-varying Drift Rate, the Signal Suppression and the Utility Maximisation to Account for Road Crossing Decisions\".",
-  "description": "Continuous 64-channel BioSemi ActiveTwo EEG recordings from 24 adult participants performing a virtual first-person pedestrian road-crossing task. Vehicles approached from the left or right at several times-to-arrival. The data support modelling of road-crossing decisions with time-varying drift rates, signal suppression and utility maximisation. Recordings were decimated to 256 Hz and organised in BIDS format with event markers extracted from the trigger channel.",
-  "methods_description": "EEG was recorded with a BioSemi ActiveTwo system at 1024 Hz with 64 scalp electrodes, 4 EOG channels, mastoid references and a digital trigger channel. Files were decimated to 256 Hz in BioSemi ActiTools v9.01 with a 52 Hz anti-aliasing low-pass filter. The task was implemented in Unity, with one practice block and four test blocks of 32 trials. Trials crossed 2 vehicle approach directions with 4 times-to-arrival (2.5, 3.0, 3.5 and 4.0 s).",
+  "description": "Continuous 64-channel BioSemi ActiveTwo EEG recordings from 24 adults performing a virtual first-person pedestrian road-crossing task in Unity. The task crossed two vehicle approach directions with four times-to-arrival. The recordings were collected to study road-crossing decisions using time-varying drift rates, signal suppression and utility maximisation. Data were decimated from 1024 Hz to 256 Hz and organised in BIDS as a derivative of the upstream Zenodo release.",
+  "methods_description": "EEG was recorded with a BioSemi ActiveTwo system (64 scalp electrodes, 4 EOG, mastoid and auxiliary channels) at 1024 Hz and decimated to 256 Hz in BioSemi ActiTools v9.01 with a 52 Hz anti-aliasing low-pass filter. Participants completed one practice block and four testing blocks of 32 trials in a virtual road-crossing task, with vehicles approaching from the left or right at times-to-arrival of 2.5, 3.0, 3.5 or 4.0 s.",
   "license": "CC-BY-4.0",
   "dataset_type": "derivative",
   "authors": {
@@ -36,18 +36,25 @@
       "term": "road crossing"
     },
     {
-      "term": "Decision Making",
-      "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D003657"
-    },
-    {
-      "term": "pedestrian behaviour"
+      "term": "decision making"
     },
     {
       "term": "drift diffusion model"
     },
     {
+      "term": "pedestrian behavior"
+    },
+    {
       "term": "virtual reality"
+    },
+    {
+      "term": "signal suppression"
+    },
+    {
+      "term": "utility maximisation"
+    },
+    {
+      "term": "time-to-arrival"
     }
   ],
   "related_identifiers": [
@@ -69,7 +76,7 @@
     {
       "identifier": "10.31234/osf.io/h5qwa",
       "identifier_type": "DOI",
-      "relation_type": "IsDescribedBy"
+      "relation_type": "References"
     },
     {
       "identifier": "10.5281/zenodo.8321135",
@@ -93,5 +100,5 @@
     ".tsv",
     ".yml"
   ],
-  "source_hash": "421d516b5051e716753f865133987890561f5220d9161a90f3e7f81605ae668b"
+  "source_hash": "2c5a2e21577378482d17900b83394c8eaef0eafad9fc63cec5799fbdf0261ddb"
 }
