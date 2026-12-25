@@ -1,5 +1,7 @@
 # EEG Dataset and Processing script Associated with the Manuscript, "Using the Time-varying Drift Rate, the Signal Suppression and the Utility Maximisation to Account for Road Crossing Decisions".
 
+The original source files (sourcedata/) are not part of this NEMAR copy: they were removed on 2026-12-25. Statements below about sourcedata/ describe earlier versions.
+
 ## Dataset overview
 
 Continuous BioSemi ActiveTwo EEG recordings (`DatasetType: "derivative"` because upstream files were decimated immediately after `1024 Hz` acquisition to `256.0 Hz` in BioSemi ActiTools v9.01 with a `52 Hz` anti-aliasing low-pass filter) from 24 adult participants (`sub-01`..`sub-24`, `task-roadcrossing`) performing a virtual pedestrian road-crossing task at the University of Leeds:
