@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "enriched",
   "title": "EEG Dataset and Processing script Associated with the Manuscript, \"Using the Time-varying Drift Rate, the Signal Suppression and the Utility Maximisation to Account for Road Crossing Decisions\".",
-  "description": "Continuous 64-channel BioSemi ActiveTwo EEG recordings from 24 adults performing a virtual first-person pedestrian road-crossing task in Unity. The task crossed two vehicle approach directions with four times-to-arrival. The recordings were collected to study road-crossing decisions using time-varying drift rates, signal suppression and utility maximisation. Data were decimated from 1024 Hz to 256 Hz and organised in BIDS as a derivative of the upstream Zenodo release.",
-  "methods_description": "EEG was recorded with a BioSemi ActiveTwo system (64 scalp electrodes, 4 EOG, mastoid and auxiliary channels) at 1024 Hz and decimated to 256 Hz in BioSemi ActiTools v9.01 with a 52 Hz anti-aliasing low-pass filter. Participants completed one practice block and four testing blocks of 32 trials in a virtual road-crossing task, with vehicles approaching from the left or right at times-to-arrival of 2.5, 3.0, 3.5 or 4.0 s.",
+  "description": "Continuous EEG recordings from 24 laboratory participants performing a first-person virtual road-crossing decision task in Unity (Experiment 2 of Lin et al.). The BIDS derivative provides downsampled 256 Hz BioSemi ActiveTwo BDF files with 64 scalp EEG channels, EOG, mastoid and auxiliary channels, and hardware trigger events. The task varied vehicle approach direction and time to arrival. The data support modelling of road-crossing decisions with time-varying drift rates, signal suppression and utility maximisation.",
+  "methods_description": "EEG was acquired with a BioSemi ActiveTwo system (64 scalp channels, 4 EOG, 2 mastoid, 2 unused auxiliary inputs, and a Status trigger channel) at 1024 Hz and decimated to 256 Hz with ActiTools 9.01. Participants completed a practice block and four test blocks of 32 trials, with vehicles approaching from the left or right at times to arrival of 2.5, 3, 3.5 or 4 s.",
   "license": "CC-BY-4.0",
   "dataset_type": "derivative",
   "authors": {
@@ -33,10 +33,17 @@
       "term": "EEG"
     },
     {
+      "term": "Electroencephalography",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D004569"
+    },
+    {
       "term": "road crossing"
     },
     {
-      "term": "decision making"
+      "term": "Decision Making",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D003657"
     },
     {
       "term": "drift diffusion model"
@@ -54,7 +61,7 @@
       "term": "utility maximisation"
     },
     {
-      "term": "time-to-arrival"
+      "term": "BioSemi ActiveTwo"
     }
   ],
   "related_identifiers": [
@@ -76,12 +83,7 @@
     {
       "identifier": "10.31234/osf.io/h5qwa",
       "identifier_type": "DOI",
-      "relation_type": "References"
-    },
-    {
-      "identifier": "10.5281/zenodo.8321135",
-      "identifier_type": "DOI",
-      "relation_type": "IsDerivedFrom"
+      "relation_type": "IsDescribedBy"
     }
   ],
   "resource_type_general": "Dataset",
@@ -100,5 +102,5 @@
     ".tsv",
     ".yml"
   ],
-  "source_hash": "2c5a2e21577378482d17900b83394c8eaef0eafad9fc63cec5799fbdf0261ddb"
+  "source_hash": "20e4568f7c5f162ba612a0ad5d117b499913158903721e90afa23e519120d4cc"
 }
