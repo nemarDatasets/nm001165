@@ -8,10 +8,10 @@
       "LowPassCutoffHz": 52.0
     }
   },
-  "RecordingDuration": 2167.99609375,
+  "RecordingDuration": 2168.0,
   "RecordingType": "continuous",
-  "EEGReference": "CMS/DRL",
-  "EEGGround": "n/a",
+  "EEGReference": "BioSemi Common Mode Sense (CMS) with Driven Right Leg (DRL) feedback",
+  "EEGGround": "BioSemi CMS/DRL system",
   "EEGPlacementScheme": "10-20",
   "EEGChannelCount": 64,
   "EOGChannelCount": 4,

@@ -1,15 +1,20 @@
-1.0.4 2026-12-06
+1.0.5	2026-12-26
+  - Regenerate the light NeuralReport and store the HTML directly in Git with the other report files.
+  - Pin Zenodo v2 (10.5281/zenodo.8346121), document the EEG subset and archive omissions, and include the CC-BY-4.0 license.
+  - Describe the Status event selection, participant labels and BioSemi reference. Count the final sample interval in each recording duration.
+
+1.0.4	2026-12-06
   - 2026-12-25 NEMAR admin edit: removed sourcedata/ (original source files); no recording, channel or event file changed.
   - Relabel upstream decimation token task-deci to protocol label task-roadcrossing across all 24 subjects, retype EXG1..4 to EOG and EXG5..8 to MISC (EEG=64, EOG=4, Misc=4, Trig=1), move task-deci_events.json to root events.json, and refresh NeuralReport QC.
 
-1.0.3 2026-12-06
+1.0.3	2026-12-06
   - Add verbatim EthicsApprovals and companion publication metadata (10.31234/osf.io/h5qwa), enrich EEG hardware/filter sidecars, generate 4-file derivatives/neuralreport QC summary, and update README.
 
-1.0.2 2026-12-06
+1.0.2	2026-12-06
   - events.tsv: 18640 event rows added from the recordings' own markers/annotations (existing rows unchanged) (enrich_events).
   - events.json: column descriptions added (enrich_events).
 
-1.0.1 2026-12-05
+1.0.1	2026-12-05
   - normalized SourceDatasets DOI to bare identifier.
   - added README citation section.
   - generated factual overview section from dataset metadata.
@@ -18,5 +23,5 @@
   - added factual at-a-glance summary.
   - Version in dataset_description.json set to 1.0.1 (was 1.0.0).
 
-1.0.0 2026-12-05
+1.0.0	2026-12-05
   - NEMAR BIDS conversion of EEG Dataset and Processing script Associated with the Manuscript, "Using the Time-varying Drift Rate, the Signal Suppression and the Utility Maximisation to Account for Road Crossing Decisions". (DOI 10.5281/zenodo.8346121): recordings converted with signal samples preserved unchanged.

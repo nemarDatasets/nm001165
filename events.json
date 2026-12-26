@@ -4,11 +4,11 @@
     "Units": "s"
   },
   "duration": {
-    "Description": "Event duration",
+    "Description": "Instantaneous marker with zero duration",
     "Units": "s"
   },
   "value": {
-    "Description": "Unsigned integer state of BioSemi Status trigger inputs 1-8 at each transition (18,640 events total across the 24 BDF files; per-bit Unity trigger lookup not tabulated in the Zenodo 8346121 deposit)."
+    "Description": "Nonzero low byte of BioSemi Status at sample zero or a state transition. Returns to zero are excluded. Raw codes precede the label corrections in the upstream scripts."
   },
   "sample": {
     "Description": "Zero-based sample index at 256.0 Hz"

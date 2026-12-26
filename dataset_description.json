@@ -13,15 +13,15 @@
   "SourceDatasets": [
     {
       "DOI": "10.5281/zenodo.8346121",
-      "URL": "https://doi.org/10.5281/zenodo.8346121",
-      "Version": "1"
+      "URL": "https://zenodo.org/records/8346121",
+      "Version": "v2"
     }
   ],
   "ReferencesAndLinks": [
     "https://doi.org/10.31234/osf.io/h5qwa",
     "https://doi.org/10.5281/zenodo.8346121"
   ],
-  "Version": "1.0.4",
+  "Version": "1.0.5",
   "HowToAcknowledge": "Please cite the original data release and associated publication listed in SourceDatasets and ReferencesAndLinks.",
   "GeneratedBy": [
     {
