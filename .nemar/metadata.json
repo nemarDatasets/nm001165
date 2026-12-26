@@ -1,9 +1,9 @@
 {
   "version": "2.0",
-  "pipeline_stage": "validated",
+  "pipeline_stage": "enriched",
   "title": "EEG Dataset and Processing script Associated with the Manuscript, \"Using the Time-varying Drift Rate, the Signal Suppression and the Utility Maximisation to Account for Road Crossing Decisions\".",
-  "description": "Continuous EEG recordings from 24 laboratory participants in Experiment 2 of a virtual road-crossing study, in which participants made first-person pedestrian crossing decisions in a Unity environment while vehicle approach direction and time to arrival varied. The BIDS derivative provides 256 Hz downsampled BioSemi ActiveTwo BDF recordings (73 channels, about 14.9 hours in total), event codes from the trigger channel, and an automated quality-control report. The data support modelling of road-crossing decisions with time-varying drift rate, signal suppression and utility maximisation.",
-  "methods_description": "EEG was acquired with a BioSemi ActiveTwo system (64 scalp channels, 4 EOG, 4 mastoid/auxiliary channels, and a Status trigger channel) at 1024 Hz and decimated to 256 Hz with ActiTools 9.01. Participants completed a practice block and four test blocks of 32 trials. Vehicle approach direction (left or right) and time to arrival (2.5, 3, 3.5 or 4 s) were varied.",
+  "description": "Continuous EEG recordings from 24 laboratory participants performing a first-person virtual road-crossing decision task in Unity (Experiment 2 of Lin et al.). The task varied vehicle approach direction and time to arrival. The recordings were acquired with a BioSemi ActiveTwo system, downsampled to 256 Hz, and include 64 scalp EEG channels, EOG, mastoid and trigger channels. The collection is a BIDS derivative of a Zenodo release and includes a quality-control report.",
+  "methods_description": "EEG was acquired with a BioSemi ActiveTwo system at 1024 Hz and decimated to 256 Hz with ActiTools 9.01. Each recording has 73 channels: 64 scalp EEG, 4 EOG, 4 MISC and 1 trigger. Participants completed a practice block followed by four test blocks of 32 trials. Vehicle approach direction (left or right) and time to arrival (2.5, 3, 3.5 or 4 s) were varied.",
   "license": "CC-BY-4.0",
   "dataset_type": "derivative",
   "authors": {
@@ -41,10 +41,24 @@
       "value_uri": "http://id.nlm.nih.gov/mesh/D003657"
     },
     {
-      "term": "pedestrian behaviour"
+      "term": "Electroencephalography",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D004569"
     },
     {
       "term": "drift diffusion model"
+    },
+    {
+      "term": "pedestrian behavior"
+    },
+    {
+      "term": "virtual reality"
+    },
+    {
+      "term": "BioSemi ActiveTwo"
+    },
+    {
+      "term": "time to arrival"
     }
   ],
   "related_identifiers": [
@@ -66,7 +80,7 @@
     {
       "identifier": "10.31234/osf.io/h5qwa",
       "identifier_type": "DOI",
-      "relation_type": "IsDescribedBy"
+      "relation_type": "References"
     }
   ],
   "resource_type_general": "Dataset",
@@ -75,7 +89,7 @@
     "eeg"
   ],
   "sizes": [
-    "2.81 GB (26 files)"
+    "2.81 GB (25 files)"
   ],
   "formats": [
     ".bdf",
@@ -85,5 +99,5 @@
     ".tsv",
     ".yml"
   ],
-  "source_hash": "26146655c7befbab9746a283c570d8e1f65f2a9c7fc3a38bb7dd70610cd83e2c"
+  "source_hash": "dd295b4a2f3dd33f3f56668c8db23de5bb2d7a36ea78840084235ea36880d7cb"
 }
