@@ -31,3 +31,15 @@ Lin et al. state on p. 15, in the Experiment 1 methods alongside the recruitment
 > The study received ethical approval from the School of Psychology Research Ethics Committee at the University of Leeds on 24 January 2021 under the reference number PSYC-199.
 
 The authors refer to the ethics plan for the experiments on p. 16 and describe the laboratory EEG procedure on p. 36.
+
+## Directory layout
+
+```text
+dataset_description.json       Dataset metadata and provenance
+README.md                      This documentation
+CHANGES                        Version history
+LICENSE                        License text
+participants.tsv/json          Subject inventory and column definitions
+derivatives/neuralreport/      QC report
+sub-*/                         Per-subject BIDS data directories
+```
