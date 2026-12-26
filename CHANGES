@@ -1,3 +1,7 @@
+1.0.6	2026-12-26
+  - Document how to verify the Git-hosted HTML report and distinguish it from annexed recordings.
+  - Describe the downsampled recordings, channel inventory, trigger timing and withheld acquisition times in the EEG, channels, events and scans sidecars.
+
 1.0.5	2026-12-26
   - Regenerate the light NeuralReport and store the HTML directly in Git with the other report files.
   - Pin Zenodo v2 (10.5281/zenodo.8346121), document the EEG subset and archive omissions, and include the CC-BY-4.0 license.

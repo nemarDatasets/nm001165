@@ -12,5 +12,6 @@
   },
   "sample": {
     "Description": "Zero-based sample index at 256.0 Hz"
-  }
+  },
+  "Description": "Hardware markers from the Status low byte before any timing realignment to the Unity task log."
 }

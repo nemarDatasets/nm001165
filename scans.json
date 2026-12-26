@@ -1,0 +1,9 @@
+{
+  "Description": "One continuous BDF recording per laboratory participant. Acquisition times are withheld.",
+  "filename": {
+    "Description": "Recording path relative to the participant directory."
+  },
+  "acq_time": {
+    "Description": "Acquisition time, withheld for privacy."
+  }
+}
