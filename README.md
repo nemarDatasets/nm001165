@@ -1,3 +1,5 @@
+[![DOI](https://img.shields.io/badge/DOI-10.82901%2Fnemar.nm001165-blue)](https://doi.org/10.82901/nemar.nm001165)
+
 # EEG Dataset and Processing script Associated with the Manuscript, "Using the Time-varying Drift Rate, the Signal Suppression and the Utility Maximisation to Account for Road Crossing Decisions".
 
 This BIDS derivative contains continuous EEG from all 24 laboratory participants in Experiment 2 of Lin et al.'s virtual road-crossing study. It includes all 24 downsampled BDF recordings, one per participant, totalling 14.926389 hours. The behavioural archive (`eeg_data.zip`) and processing scripts (`eeg_scripts.zip`) remain on Zenodo. The online experiment is outside the scope of this collection.
